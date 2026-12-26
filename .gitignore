@@ -1,0 +1,10 @@
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.json
+
+# Windows OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
